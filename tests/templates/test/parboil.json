@@ -39,6 +39,9 @@
             "template": "license"
         }
     },
+    "_files": {
+        "project.txt": "{{ Project|slugify }}.txt"
+    },
     "files": {
         "subfolder/rename_me.txt": "subfolder/{{ '%H_00'|strftime }}_{{ Project|fileify }}.txt",
         "rename_and_move_me.txt": "{{ time '%Y' %}/{{ '%Y-%d-%m'|strftime }}_{{ Filename }}.txt"
